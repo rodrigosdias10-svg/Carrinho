@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Minha Loja Online</title>
+</head>
+
+<body>
+
+  <!-- Cabeçalho principal -->
+  <header class="header">
+    <img id="Loja" src="imagens/Edit.png">
+
+    <nav class="nav-menu">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#produtos">Produtos</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+
+    <!-- Mini carrinho fixo no topo -->
+    <div class="mini-cart" id="mini-cart-btn">
+      <span>🛒</span>
+      <span id="cart-count">0</span>
+
+      <!-- Dropdown do mini carrinho -->
+      <div class="mini-cart-dropdown" id="mini-cart-dropdown">
+        <h4>Resumo do Carrinho</h4>
+        <ul id="mini-cart-list"></ul>
+        <p id="mini-total">Total: R$ 0,00</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <main id="home">
+
+    <!-- Banner promocional -->
+    <section class="banner" aria-label="Destaque principal">
+      <h2>Promoções Imperdíveis</h2>
+      <p>Os melhores produtos com os melhores preços!</p>
+    </section>
+
+    <!-- Seção de produtos -->
+    <section id="produtos" class="products">
+      <h2>Produtos</h2>
+      <div id="product-list" class="product-grid"></div>
+    </section>
+
+    <!-- Carrinho principal -->
+    <section class="cart">
+      <h2>Seu Carrinho</h2>
+      <ul id="cart-list"></ul>
+      <p id="total" class="cart-total">Total: R$ 0,00</p>
+      <button id="finalizar-compra" class="btn-primary">Finalizar Compra</button>
+      <p id="mensagem-compra" class="feedback-msg"></p>
+    </section>
+
+    <!-- Seção "Sobre a loja" -->
+    <section id="sobre" class="about">
+      <h2 class="about-title">Sobre a Loja</h2>
+      <p class="about-text">
+        Somos uma loja dedicada a oferecer produtos de qualidade com os melhores preços.
+      </p>
+
+      <div class="about-content">
+        <!-- Vídeo institucional -->
+        <div class="promo-video">
+          <h3>Conheça nossa loja</h3>
+          <video controls>
+            <source src="img/video.mp4" type="video/mp4">
+            Seu navegador não suporta vídeo.
+          </video>
+        </div>
+
+        <!-- Localização e conteúdo externo -->
+        <div class="location">
+          <h3>Nossa Localização e Novidades</h3>
+          <div class="iframes-container">
+            <iframe 
+              src="https://www.youtube.com/embed/a4cA0ET9DRY?si=WXRjD9ngmuBGpHN7" 
+              title="Vídeo externo" 
+              allowfullscreen>
+            </iframe>
+
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3917.514366941278!2d-37.0717!3d-10.9472!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTDCsDU2JzUwLjAiUyAzN8KwMDQnMTguMSJX!5e0!3m2!1spt-BR!2sbr!4v1600000000000!5m2!1spt-BR!2sbr" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade" 
+              title="Maps">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de contato -->
+    <section id="contato" class="contact">
+      <h2>Contato</h2>
+      <form id="formulario">
+        <input type="text" id="nome" placeholder="Seu Nome" aria-label="Nome">
+        <input type="email" id="email" placeholder="Seu Email" aria-label="Email">
+        <button type="submit" class="btn-primary">Enviar</button>
+      </form>
+      <p id="mensagem" class="feedback-msg"></p>
+    </section>
+
+    <!-- Lista de tarefas (exercício DOM) -->
+    <center><section class="todo">
+      <h2>Lista de Tarefas da Loja</h2>
+      <div class="todo-input-group">
+        <input type="text" id="nova-tarefa" placeholder="Digite uma tarefa..." aria-label="Nova tarefa">
+        <button id="adicionar" class="btn-secondary">Adicionar</button>
+      </div>
+      <ul id="lista-tarefas"></ul>
+    </section></center>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>&copy; 2026 Minha Loja Online</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
